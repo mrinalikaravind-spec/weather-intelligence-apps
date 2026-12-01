@@ -1,0 +1,6 @@
+{
+  "name": "Skylens Weather Intelligence",
+  "description": "Real-time meteorological conditions, 7-day temperature trends, and smart planning recommendations powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
